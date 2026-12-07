@@ -1643,3 +1643,6 @@ body.pop .crp-rel-tl-task-link:focus-visible{ outline:2px solid #1F3F8E; outline
 body.pop .crp-rel-badge.crp-rel-origem{
   background:#E8F0FE; color:#053F88; border:1px solid #C7D4EA;
 }
+
+/* CRP: exibe "Ver detalhes" (orientacoes da tarefa) apenas em subprocessos e na origem */
+.crp-rel-tl-item:not(.origem):not(:has(a[href*="wfrel_tracker_detail.aspx"])) details.crp-rel-instr { display: none !important; }
